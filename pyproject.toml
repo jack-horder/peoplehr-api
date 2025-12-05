@@ -1,0 +1,12 @@
+[project]
+name = "peoplehr-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "asyncio>=4.0.0",
+    "httpx>=0.28.1",
+    "pandas>=2.3.3",
+]
